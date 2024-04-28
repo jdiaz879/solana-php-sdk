@@ -6,6 +6,7 @@ use Attestto\SolanaPhpSdk\Accounts\Did\VerificationMethodStruct;
 use Attestto\SolanaPhpSdk\Accounts\Did\ServiceStruct;
 use Attestto\SolanaPhpSdk\Borsh\Borsh;
 use Attestto\SolanaPhpSdk\Borsh\BorshDeserializable;
+use Attestto\SolanaPhpSdk\Borsh\BorshObject;
 
 /**
  * Class DidData
@@ -24,8 +25,8 @@ use Attestto\SolanaPhpSdk\Borsh\BorshDeserializable;
 class DidData
 {
 
-    use BorshDeserializable;
-
+    use BorshObject;
+    public $keyData;
 
     public const SCHEMA = [
         VerificationMethodStruct::class => VerificationMethodStruct::SCHEMA[VerificationMethodStruct::class],
